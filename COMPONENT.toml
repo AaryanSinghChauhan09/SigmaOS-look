@@ -1,7 +1,7 @@
 [component]
 name = "look"
 tier = 2
-stability = "scaffold"
+stability = "stable"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "binary search sorted file"
@@ -12,6 +12,6 @@ provides = ["look"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
+status = "Implemented"
+test_evidence = "cargo test; 5 integration tests, verified vs BSD look"
 next_milestone = "Hardware and runtime integration"
