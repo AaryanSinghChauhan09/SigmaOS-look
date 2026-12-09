@@ -4,7 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "util-linux look text filter"
+description = "binary search sorted file"
 upstream = []
 
 [contract]

@@ -1,6 +1,6 @@
 # look
 
-util-linux look text filter
+binary search sorted file
 
 - **Category:** text
 - **Engine:** rust
