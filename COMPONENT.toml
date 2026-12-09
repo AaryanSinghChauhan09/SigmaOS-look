@@ -1,0 +1,17 @@
+[component]
+name = "look"
+tier = 2
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "util-linux look text filter"
+upstream = []
+
+[contract]
+provides = ["look"]
+depends_on = []
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
