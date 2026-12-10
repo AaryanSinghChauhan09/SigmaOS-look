@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-look
 - **Description:** binary search sorted file
-- **Implementation:** Rust crate — 2 source file(s), ~290 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Implementation:** Rust crate — 2 source file(s), ~289 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: scaffold look component (2026-12-09)
-- **Working tree:** 4 uncommitted change(s)
+- **Last commit:** Implement look: BSD look-compatible sorted-file prefix search (2026-12-09)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-look.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** look
 - **Depends on:** —
 
