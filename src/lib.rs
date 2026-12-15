@@ -14,8 +14,7 @@ use std::io;
 use std::path::Path;
 
 /// Runtime options.
-#[derive(Clone, Debug)]
-#[derive(Default)]
+#[derive(Clone, Debug, Default)]
 pub struct LookOpts {
     /// `-d`: compare only blanks and alphanumerics.
     pub alnum: bool,
@@ -26,7 +25,6 @@ pub struct LookOpts {
     /// `-t CHAR`: truncate the search string at the first CHAR.
     pub terminate: Option<char>,
 }
-
 
 /// Default dictionary path, honouring `WORDLIST` then `-a`.
 pub fn default_dict(alternative: bool) -> String {
