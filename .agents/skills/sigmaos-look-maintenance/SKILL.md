@@ -1,6 +1,6 @@
 ---
 name: sigmaos-look-maintenance
-description: Maintain SigmaOS-look (system): binary search sorted file
+description: "Maintain SigmaOS-look (system): binary search sorted file"
 ---
 
 # SigmaOS-look Maintenance & Parity Skill
