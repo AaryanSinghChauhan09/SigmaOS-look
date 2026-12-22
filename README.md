@@ -6,7 +6,7 @@ binary search sorted file
 - **Engine:** rust
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** look
+- **Provides:** `look`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
