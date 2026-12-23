@@ -1,5 +1,5 @@
 [component]
-name = "look"
+name = "SigmaOS-look"
 tier = 2
 stability = "stable"
 language = "rust"
