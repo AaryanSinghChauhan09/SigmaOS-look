@@ -8,7 +8,7 @@ description = "binary search sorted file"
 upstream = []
 
 [contract]
-provides = ["look"]
+provides = ["look", "sigmaos-look"]
 depends_on = []
 
 [maturity]
