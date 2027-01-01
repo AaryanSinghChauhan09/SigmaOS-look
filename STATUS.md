@@ -36,7 +36,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 - **Declared maturity:** `Implemented`
 - **Next milestone:** Hardware and runtime integration
-- **Test evidence:** cargo test; 5 integration tests, verified vs BSD look
+- **Test evidence:** cargo test; 7 integration tests; differential-verified byte-identical vs util-linux look 2.41.3 (600-case fuzz + edge suite: getopt_long, WORDLIST, /dev/full, SIGPIPE, mmap failure modes)
 - Declared next milestone: Hardware and runtime integration
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
