@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: binary search sorted file (look(1)-compatible)
- binary search sorted file (look(1)-compatible)
+ SigmaOS component: binary search sorted file (look(1)-compatible)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
