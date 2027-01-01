@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-look"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-look" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/look" \
         "${STAGE}/usr/bin/sigmaos-look"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-look/copyright"
