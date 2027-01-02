@@ -1,6 +1,7 @@
 ## SigmaOS-look
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-look — Development Plan
 - [look_Wiki](look_Wiki.md) — SigmaOS-look Component Wiki
 
 ## Fleet
